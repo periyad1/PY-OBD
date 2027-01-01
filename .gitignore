@@ -1,0 +1,9 @@
+sdk/
+out/
+*.p12
+*.apk
+*.idsig
+elm.log*
+kunci/
+pribadi/
+.DS_Store
